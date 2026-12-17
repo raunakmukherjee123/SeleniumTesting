@@ -9,7 +9,7 @@ public class SeleniumTest {
     public static void main(String[] args) {
         WebDriver webDriver=new ChromeDriver();
 
-        webDriver.navigate().to("https://leetcode.com/");
+        webDriver.navigate().to("");
 
         // set browser screen to full screen
         webDriver.manage().window().fullscreen();
